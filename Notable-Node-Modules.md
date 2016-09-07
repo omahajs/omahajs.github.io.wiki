@@ -1,5 +1,3 @@
-- [flow-bin](#flow-bin---)
-- [grunt-cli](#grunt-cli---)
 - [npm-check-updates](#npm-check-updates---)
 - [nightmare.js](#casperjs---)
 - [nodemon](#nodemon---)
@@ -7,21 +5,8 @@
 - [nsp](#nsp---) (node-security-project)
 - [plato](#plato---)
 - [snyk](#snyk---) ("So Now You Know")
-- [yo](#yo---)
 
 ---
-
-[flow-bin](https://github.com/flowtype/flow-bin) [![bitHound Score](https://www.bithound.io/github/flowtype/flow-bin/badges/score.svg)](https://www.bithound.io/github/flowtype/flow-bin) [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/flowtype/flow-bin.svg)](http://isitmaintained.com/project/flowtype/flow-bin "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/flowtype/flow-bin.svg)](http://isitmaintained.com/project/flowtype/flow-bin "Percentage of issues still open")
---------
-[![npm badge](https://nodei.co/npm/flow-bin.png?downloads=true&downloadRank=true&stars=true)](https://www.npmjs.com/package/flow-bin)
-![Download Histogram](https://nodei.co/npm-dl/flow-bin.png?&height=3&months=6)
-> Binary wrapper for [Flow](http://flowtype.org/) - A static type checker for JavaScript
-
-[grunt-cli](https://github.com/gruntjs/grunt-cli) [![bitHound Score](https://www.bithound.io/github/gruntjs/grunt-cli/badges/score.svg)](https://www.bithound.io/github/gruntjs/grunt-cli) [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/gruntjs/grunt-cli.svg)](http://isitmaintained.com/project/gruntjs/grunt-cli "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/gruntjs/grunt-cli.svg)](http://isitmaintained.com/project/gruntjs/grunt-cli "Percentage of issues still open")
----------
-[![npm badge](https://nodei.co/npm/grunt-cli.png?downloads=true&downloadRank=true&stars=true)](https://www.npmjs.com/package/grunt-cli)
-![Download Histogram](https://nodei.co/npm-dl/grunt-cli.png?&height=3&months=6)
-> [Grunt](http://gruntjs.com/)'s command line interface
 
 [npm-check-updates](https://github.com/tjunnone/npm-check-updates) [![bitHound Overall Score](https://www.bithound.io/github/tjunnone/npm-check-updates/badges/score.svg)](https://www.bithound.io/github/tjunnone/npm-check-updates) [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/tjunnone/npm-check-updates.svg)](http://isitmaintained.com/project/tjunnone/npm-check-updates "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/tjunnone/npm-check-updates.svg)](http://isitmaintained.com/project/tjunnone/npm-check-updates "Percentage of issues still open")
 -------
@@ -64,9 +49,3 @@
 [![npm badge](https://nodei.co/npm/snyk.png?downloads=true&downloadRank=true&stars=true)](https://www.npmjs.com/package/snyk)
 ![Download Histogram](https://nodei.co/npm-dl/snyk.png?&height=3&months=6)
 > CLI tool that helps you find and fix known vulnerabilities in your Node.js dependencies
-
-[yo](https://github.com/yeoman/yo) [![bitHound Score](https://www.bithound.io/github/yeoman/yo/badges/score.svg)](https://www.bithound.io/github/yeoman/yo) [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/yeoman/yo.svg)](http://isitmaintained.com/project/yeoman/yo "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/yeoman/yo.svg)](http://isitmaintained.com/project/yeoman/yo "Percentage of issues still open")
---
-[![npm badge](https://nodei.co/npm/yo.png?downloads=true&downloadRank=true&stars=true)](https://www.npmjs.com/package/yo)
-![Download Histogram](https://nodei.co/npm-dl/yo.png?&height=3&months=6)
-> CLI tool for running [Yeoman](http://yeoman.io/) generators
