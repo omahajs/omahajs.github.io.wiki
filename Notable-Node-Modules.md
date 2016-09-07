@@ -1,18 +1,12 @@
-- [npm-check-updates](#npm-check-updates---)
 - [nightmare.js](#casperjs---)
 - [nodemon](#nodemon---)
+- [npm-check-updates](#npm-check-updates---)
 - [npmrc](#npmrc---)
 - [nsp](#nsp---) (node-security-project)
 - [plato](#plato---)
 - [snyk](#snyk---) ("So Now You Know")
 
 ---
-
-[npm-check-updates](https://github.com/tjunnone/npm-check-updates) [![bitHound Overall Score](https://www.bithound.io/github/tjunnone/npm-check-updates/badges/score.svg)](https://www.bithound.io/github/tjunnone/npm-check-updates) [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/tjunnone/npm-check-updates.svg)](http://isitmaintained.com/project/tjunnone/npm-check-updates "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/tjunnone/npm-check-updates.svg)](http://isitmaintained.com/project/tjunnone/npm-check-updates "Percentage of issues still open")
--------
-[![npm badge](https://nodei.co/npm/npm-check-updates.png?downloads=true&downloadRank=true&stars=true)](https://www.npmjs.com/package/npm-check-updates)
-![Download Histogram](https://nodei.co/npm-dl/npm-check-updates.png?&height=3&months=6)
-> CLI tool that allows you to upgrade your package.json or bower.json dependencies
 
 [nightmare](https://github.com/segmentio/nightmare) [![bitHound Score](https://www.bithound.io/github/segmentio/nightmare/badges/score.svg)](https://www.bithound.io/github/segmentio/nightmare) [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/segmentio/nightmare.svg)](http://isitmaintained.com/project/segmentio/nightmare "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/segmentio/nightmare.svg)](http://isitmaintained.com/project/segmentio/nightmare "Percentage of issues still open")
 --------
@@ -25,6 +19,12 @@
 [![npm badge](https://nodei.co/npm/nodemon.png?downloads=true&downloadRank=true&stars=true)](https://www.npmjs.com/package/nodemon)
 ![Download Histogram](https://nodei.co/npm-dl/nodemon.png?&height=3&months=6)
 > Monitor for any changes in your node.js application and automatically restart the server - perfect for development
+
+[npm-check-updates](https://github.com/tjunnone/npm-check-updates) [![bitHound Overall Score](https://www.bithound.io/github/tjunnone/npm-check-updates/badges/score.svg)](https://www.bithound.io/github/tjunnone/npm-check-updates) [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/tjunnone/npm-check-updates.svg)](http://isitmaintained.com/project/tjunnone/npm-check-updates "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/tjunnone/npm-check-updates.svg)](http://isitmaintained.com/project/tjunnone/npm-check-updates "Percentage of issues still open")
+-------
+[![npm badge](https://nodei.co/npm/npm-check-updates.png?downloads=true&downloadRank=true&stars=true)](https://www.npmjs.com/package/npm-check-updates)
+![Download Histogram](https://nodei.co/npm-dl/npm-check-updates.png?&height=3&months=6)
+> CLI tool that allows you to upgrade your package.json or bower.json dependencies
 
 [npmrc](https://github.com/deoxxa/npmrc) [![bitHound Overall Score](https://www.bithound.io/github/deoxxa/npmrc/badges/score.svg)](https://www.bithound.io/github/deoxxa/npmrc) [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/deoxxa/npmrc.svg)](http://isitmaintained.com/project/deoxxa/npmrc "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/deoxxa/npmrc.svg)](http://isitmaintained.com/project/deoxxa/npmrc "Percentage of issues still open")
 -------
