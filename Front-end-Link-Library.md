@@ -1,0 +1,140 @@
+Getting Started
+---------------
+- [Simplified JavaScript Jargon](https://github.com/HugoGiraudel/SJSJ/blob/master/README.md)
+- [How to Keep up to date on Front-end Technologies](https://uptodate.frontendrescue.org/)
+- [JS Community Leaders (JS "Hall of Fame")](http://bestof.js.org/hof/)
+- [Front-end Hyperpolyglot (a comparison of popular JS frameworks)](http://jeffcarp.github.io/frontend-hyperpolyglot/)
+- [Why Grunt? (written by the guy that made Grunt)](http://benalman.com/news/2012/08/why-grunt/)
+- [Ways to Remove `console.log` Statements](http://elijahmanor.com/grunt-away-those-pesky-console-log-statements/)
+- **JavaScript**
+  - [Annotated ECMA5 Specification](https://es5.github.io/)
+  - [You Don't Know JS (book series)](https://github.com/getify/You-Dont-Know-JS)
+  - [Mostly Adequate Guide to Functional Programming in JavaScript](https://drboolean.gitbooks.io/mostly-adequate-guide/content/)
+  - [True Hash Maps in JavaScript](http://ryanmorr.com/true-hash-maps-in-javascript/)
+  - [JS Promises Article (with code examples)](http://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html)
+  - [bestof.js.org](http://bestof.js.org/#/home)
+  - [JavaScript MVC (A LIST APART Article)](http://alistapart.com/article/javascript-mvc)
+  - [Nested Models in Backbone.js](http://www.crittercism.com/blog/nested-attributes-in-backbone-js-models)
+  - [Dancing with Marionette (youtube channel)](https://www.youtube.com/channel/UC6dVRPnSACav2AYB5XG7BZw)
+  - [ECMAScript Compatibility Table (ES5 vs ES6)](https://kangax.github.io/compat-table/es5/)
+- **RequireJS**
+  - [Patterns for separating RequireJS config from main module](https://github.com/jrburke/requirejs/wiki/Patterns-for-separating-config-from-the-main-module)
+  - [Simplified CommonJS wrapper and AMD define](https://github.com/jrburke/requirejs/wiki/Differences-between-the-simplified-CommonJS-wrapper-and-standard-AMD-define)
+  - [RequireJS AMD "Sugar"](http://requirejs.org/docs/whyamd.html#sugar)
+  - [Parsing JSON files loaded with RequireJS text! plugin while using Karma](https://github.com/karma-runner/karma/issues/740)
+- **Templates**
+  - [Client-side Templating Throwdown](https://engineering.linkedin.com/frontend/client-side-templating-throwdown-mustache-handlebars-dustjs-and-more)
+  - [HandlebarsJS Template Precompilation](http://handlebarsjs.com/precompilation.html)
+- **HTML5/CSS3**
+  - [What Web Can Do Today](https://whatwebcando.today/) - An overview of the device integration HTML5 APIs
+  - [WAI-ARIA 1.0 Authoring Practices](http://www.w3.org/TR/wai-aria-practices/#aria_ex)
+  - [Web Accessibility Basics](http://accessibility.parseapp.com/) - Hands on tutorial from facebook
+  - [HTML Vocabulary](http://apps.workflower.fi/vocabs/html/en)
+  - [CSS Vocabulary](http://apps.workflower.fi/vocabs/css/en)
+  - [CSS Guidelines](http://cssguidelin.es/#css-selectors)
+  - [Better Dropdown Menus](https://css-tricks.com/dropdown-menus-with-more-forgiving-mouse-movement-paths/)
+  - [CSS Pro Tips](https://github.com/AllThingsSmitty/css-protips?utm_campaign=Front+End+Dev+Weekly&utm_medium=email&utm_source=Front_End_Dev_Weekly_81)
+  - [CSS-only Dropdowns with the Checkbox Hack](http://tutorialzine.com/2015/08/quick-tip-css-only-dropdowns-with-the-checkbox-hack/)
+  - [Everything you always wanted to know about touch icons](https://mathiasbynens.be/notes/touch-icons) - “Touch icons” are the favicons of mobile devices and tablets.
+  - [Favicon Cheatsheet](https://github.com/audreyr/favicon-cheat-sheet)
+  - [Eric Meyer CSS Reset](http://meyerweb.com/eric/tools/css/reset/)
+  - [Sub-Pixel Problems in CSS [JSFiddle Demo](https://jsfiddle.net/q5BQs/3/)](http://ejohn.org/blog/sub-pixel-problems-in-css/)
+- **Git**
+  - [first aid git](http://firstaidgit.io/#/) - _A searchable collection of the most frequently asked Git questions_
+  - [Interactive Git Cheatsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
+
+Web Tools
+---------
+- Bookmarklets:
+  - [Ramda in the Console](https://github.com/ramda/ramda/blob/master/BOOKMARKLET.md)
+  - [Squirt speed reader](https://www.squirt.io/install.html)
+  - [gremlins.js](https://rawgit.com/marmelab/gremlins.js/master/bookmarklet.html) - Monkey test web pages 
+  - [Mozilla Goggles](https://webmaker.org/en-US/goggles) - X-ray goggles for websites
+  - [justice.js](https://okor.github.io/justice/) - Performance metric bar with a streaming FPS graph
+  - [tota11y](https://khan.github.io/tota11y/) - Accessibility visualization toolkit
+  - [Visual ARIA](http://whatsock.com/training/matrices/visual-aria.htm)
+  - [SVG Crowbar](https://nytimes.github.io/svg-crowbar/) - Extracts an SVG node and accompanying styles from an HTML document and allows you to download it all as an SVG file
+- [Sibbel](https://sibbell.com/about/) - _Software gets updated for a reason. Sibbell will tell you why and when._
+- [GitHub Linker Chrome Extension](https://github.com/github-linker/chrome-extension) - _Makes import statements clickable and more_
+- [VersionEye](https://www.versioneye.com/) - Notifies you about outdated dependencies in your software projects
+- [Happy Apps](http://www.happyapps.io/) - _Sophisticated uptime monitoring without the noise_
+- [Google Structured Data Testing Tool](https://developers.google.com/structured-data/testing-tool/)
+- [JSON Generator](http://beta.json-generator.com/)
+- [Regular Expressions 101](https://regex101.com/) - _Online Regex tester and debugger_
+- [K3YCOD3S](http://keycodes.atjayjo.com/) - _Small application to grab keyboard and character codes_
+- [SVG Circus](http://svgcircus.com/) - _SVG Circus enables you to create cool animated SVG spinners, loaders and other looped animations in seconds._
+- [loading.io](http://loading.io/) - _Build your AJAX loading icons with SVG/CSS?GIF!_
+- [UX Check](http://www.uxcheck.co/) - _Improve your website's UX_
+- **JavaScript**
+  - [JavaScript AST Explorer](http://felix-kling.de/esprima_ast_explorer/)
+  - [JS Code Generator Demo](https://estools.github.io/escodegen/demo/index.html)
+  - [jQuery Source Viewer](http://james.padolsey.com/jquery/)
+- **CSS**
+  - [CSS Deck](http://cssdeck.com/) - _#CSSis {beautiful}_
+  - [TRIDIV](http://tridiv.com/) - _Making 3D in CSS has never been easier._
+  - [CSS Menu Maker](http://cssmenumaker.com/) - _Make awesome menus_ (for **FREE**)
+  - [range.css](http://danielstern.ca/range.css/#/) - _CSS Style generator for range inputs_
+  - [Clippy](http://bennettfeely.com/clippy/) - CSS clip-path maker
+  - [CSS Easing Functions](http://easings.net/)
+  - [StyleStats](http://www.stylestats.org/) - _An evaluating tool for writing better CSS_
+  - [Stylify Me](http://stylifyme.com/) - Gain an overview of a site's style guide
+- **Security**
+  - [CSP Playground](http://www.cspplayground.com/home) - _Content Security Policy_ Playground
+  - [SecurityHeaders.io](https://securityheaders.io/) - Assess website security based HTTP response headers
+  - [SSL Decoder](https://ssldecoder.org/)
+  - [virustotal](https://www.virustotal.com/) - Free service that analyzes suspicious files and URLs
+
+Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+---------
+- [Quartz Bad Data Guide](https://github.com/Quartz/bad-data-guide/blob/master/README.md)
+- [Google Chrome DevTools Cheatsheet](http://anti-code.com/devtools-cheatsheet/)
+- [Help Me Build...](https://helpmebuild.io/) - _HelpMeBuild.io helps you discover high quality tools_
+- [stats.js.org](http://stats.js.org/) - _Gathering statistics on JavaScript projects since 2015_
+- [news.js.org](http://news.js.org/) - _Spreading the News about JavaScript since 2015_
+- [Echo JS](http://www.echojs.com/)
+- [JavaScripting](http://www.javascripting.com/) - _The definitive source of the best JavaScript libraries, frameworks, and plugins._
+- [Styleguides.io](http://styleguides.io/) - _Website Style Guide Resources_
+- [Find Guidelines on the Web](http://findguidelin.es/) - _The Fastest way to brand assets_
+- [UX Myths](http://uxmyths.com/) - _Build your website based on evidence, not false beliefs_
+- **Inspiration**
+  - [NavNav](http://navnav.co/) - _A ton of CSS, jQuery, and JavaScript responsive navigation examples, demos, and tutorials from all over the web._
+  - [UYI](http://useyourinterface.com/) - _UI Interaction Library_
+  - [Spintank](http://spintank.fr/spinlab/spin/) - Just a really cool site...
+  - [Circular progress button](http://tympanus.net/Tutorials/CircularProgressButton/) ([Codrops](http://tympanus.net/codrops/) Demo)
+  - [Progress button styles](http://tympanus.net/Development/ProgressButtonStyles/) ([Codrops](http://tympanus.net/codrops/) Demo)
+  - [Icon hover effects](http://tympanus.net/Development/IconHoverEffects/) ([Codrops](http://tympanus.net/codrops/) Demo)
+  - [Creative link effects](http://tympanus.net/Development/CreativeLinkEffects/) ([Codrops](http://tympanus.net/codrops/) Demo)
+  - [Button styles inspiration](http://tympanus.net/Development/ButtonStylesInspiration/) ([Codrops](http://tympanus.net/codrops/) Demo)
+  - [Creative button styles](http://tympanus.net/Development/CreativeButtons/) ([Codrops](http://tympanus.net/codrops/) Demo)
+  - [Animated SVG icons](http://tympanus.net/Development/AnimatedSVGIcons/) ([Codrops](http://tympanus.net/codrops/) Demo)
+  - [Animated grid layout](http://tympanus.net/Development/AnimatedGridLayout/) ([Codrops](http://tympanus.net/codrops/) Demo)
+  - [Drag and drop interaction ideas](http://tympanus.net/Development/DragDropInteractions/index.html) ([Codrops](http://tympanus.net/codrops/) Demo)
+  - [Notification styles inspiration](http://tympanus.net/Development/NotificationStyles/) ([Codrops](http://tympanus.net/codrops/) Demo)
+  - [Off-canvas menu effects](http://tympanus.net/Development/OffCanvasMenuEffects/) ([Codrops](http://tympanus.net/codrops/) Demo)
+  - [Sidebar transitions](http://tympanus.net/Development/SidebarTransitions/) ([Codrops](http://tympanus.net/codrops/) Demo)
+  - [Google Nexus website menu](http://tympanus.net/Tutorials/GoogleNexusWebsiteMenu/) ([Codrops](http://tympanus.net/codrops/) Demo)
+- **Legal**
+  - [tl;dr Legal](https://tldrlegal.com/) - _Software licenses in plain English_
+  - [Bonsai](https://www.hellobonsai.com/) - _Bulletproof contracts, simple e-signing, integrated escrow._
+  - [TermsFeed](https://termsfeed.com) - _Instant Legal Agreements (Pre-screened by lawyers and Attorneys)_
+  - [Docracy](http://www.docracy.com/) - _The web's only open collection of legal contracts and the best way to negotiate and sign documents online._
+- **Security**
+  - [Node Security Project](https://nodesecurity.io/)
+  - [So Now You Know (Snyk) Vulnerability Database (VulnDB)](https://snyk.io/vuln/) - Detailed information and remediation guidance for known vulnerabilities
+  - [OWASP Mantra Hackery](http://www.getmantra.com/hackery/)
+  - [Understanding CSRF](https://github.com/pillarjs/understanding-csrf) - What are CSRF tokens and how do they work?
+  - [HTML5 Security Cheatsheet](http://heideri.ch/jso/) - _What your browser does when you look away..._
+  - [Sandcat Browser](http://www.syhunt.com/sandcat/) - _Browser that brings unique features that are useful for pen-testers and web developers_
+  - [SSL Security Tutorial](https://raymii.org/s/tutorials/Strong_SSL_Security_On_Apache2.html)
+  - [Offensive Security Community Projects](https://www.offensive-security.com/community-projects/)
+  - [OpenSCAP](http://www.open-scap.org/) - Improve security of your infrastructure using open source tools
+  - [malc0de](http://malc0de.com/dashboard/) - Updated database of domains hosting malicious excutables
+  - [SECURELIST](https://securelist.com/) - Information about Viruses, Hackers, and Spam
+  - [threat post](https://threatpost.com/) - The first stop for security news
+  
+Fun
+---
+- [Lightsaber Escape](https://lightsaber.withgoogle.com/) - *Phone and desktop required*
+- [HelloRun](http://hellorun.helloenjoy.com/)
+- [cubes.io](http://cubes.io/) - _3D cellular automata_
+- [Text to ASCII Art Generator](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
