@@ -1,0 +1,108 @@
+##Fluency
+> **Bottom Line**: *Improve your code's readability with [function chaining](https://en.wikipedia.org/wiki/Fluent_interface)*
+
+**Example**: Using [Underscore.js](http://underscorejs.org/):
+```javascript
+// WITHOUT chaining
+var data = [];
+data.push('Well begun is');
+data.push('half done.');
+data = data.join(' ');
+return data; //'Well begun is half done.'
+```
+```javascript
+// WITH chaining (and a little point-free goodness)
+var _ = require('underscore'); //one could also use lodash
+return _.chain([])
+  .push('Well begun is')
+  .push('half done.')
+  .join(' ')
+  .value(); //'Well begun is half done.'
+```
+
+**Example**: Using [jQuery](https://jquery.com/):
+```javascript
+// WITHOUT chaining
+var $div = $('<div class="example" data-foo="bar">This is a sample div</div>');
+```
+```javascript
+// WITH chaining
+var $div = $('<div></div>')
+  .addClass('example')
+  .attr('data-foo', 'bar')
+  .text('This is a sample div');
+```
+
+**Example**: Using [plain old ES5/6](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array):
+```javascript
+// Look Ma! No Underscore/lodash/rambda/whatever!
+return []
+  .concat(['Well begun is'])
+  .concat(['half done.'])
+  .join(' '); //'Well begun is half done.'
+```
+
+More examples of chaining in the wild:
+- [Ramda](http://ramdajs.com/0.19.0/docs/#chain)
+- [Lodash](https://lodash.com/docs#_)
+- [D3.js](http://bl.ocks.org/mbostock/4062045)
+- [Bluebird Promises Library](http://bluebirdjs.com/docs/api-reference.html)
+- [JSVerbalExpressions](https://github.com/VerbalExpressions/JSVerbalExpressions)
+
+##Purity
+> Under construction
+
+##Point-Free Programming
+> **Bottom Line**: *Write code that is more adaptable, readable, and succinct*
+
+**Definition**: In *point-free programming*, functions are expressed as combinations of simpler functions without ever mentioning their arguments.
+
+
+**Example**: Consider the function, `print(x)`:
+```javascript
+function print(x) {
+    console.log(x);
+}
+```
+Next, we use `print` to act on an array:
+```javascript
+// NOT point-free
+[1, 2, 3].forEach(function printX(x) {
+    print(x);
+});
+
+// point-free
+[1, 2, 3].forEach(print);
+```
+
+##Declarative Programming
+> **Bottom Line**: *Avoid un-needed index variables and write cleaner code*
+
+```javascript
+// IMPERATIVE - tell software WHAT you want and HOW you want it
+var arr = [1, 2, 3];
+var doubledArray = [];
+var i;
+for (i = 0; i < arr.length; i++) {
+    doubledArray[i] = arr[i] * 2;
+}
+// doubledArray => [2, 4, 6]
+```
+
+```javascript
+// DECLARATIVE - tell software just WHAT you want
+var doubledArray = [1, 2, 3].map(function(val) {return val * 2;});
+// doubledArray => [2, 4, 6]
+```
+
+```javascript
+// Declarative and point-free are friends
+function double(val) {
+    return val * 2;
+}
+var doubledArray = [1, 2, 3].map(double);
+// doubledArray => [2, 4, 6]
+```
+
+##Currying and Partial Application
+> Under construction
