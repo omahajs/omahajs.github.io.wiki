@@ -11,6 +11,7 @@ Boilerplate
 Generators
 ----------
 - [Yeoman](http://yeoman.io/) - The web's scaffolding tool for modern web apps
+- [Staticman](https://staticman.net/) - Static sites with superpowers
 - [MERN](http://mern.io/) - Easily build production ready universal apps
 - [Kickoff](http://trykickoff.com/) - A lightweight front-end framework for creating scalable, performant and responsive sites
 - [Slush](https://slushjs.github.io/#/) - The streaming scaffolding system. Gulp as a replacement for Yeoman
