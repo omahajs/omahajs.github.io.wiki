@@ -1,3 +1,67 @@
+Table of Contents
+-----------------
+- [Declarative Programming](https://github.com/omahajs/omahajs.github.io/wiki/Better-JavaScript#declarative-programming)
+- [Point-free Programming](https://github.com/omahajs/omahajs.github.io/wiki/Better-JavaScript#point-free-programming)
+- [Purity](https://github.com/omahajs/omahajs.github.io/wiki/Better-JavaScript#purity)
+- [Fluency](https://github.com/omahajs/omahajs.github.io/wiki/Better-JavaScript#fluency)
+- [Composition](https://github.com/omahajs/omahajs.github.io/wiki/Better-JavaScript#composition)
+
+##Declarative Programming
+> **Bottom Line**: *Avoid un-needed index variables and write cleaner code*
+
+```javascript
+// IMPERATIVE - tell software WHAT you want and HOW you want it
+var arr = [1, 2, 3];
+var doubledArray = [];
+var i;
+for (i = 0; i < arr.length; i++) {
+    doubledArray[i] = arr[i] * 2;
+}
+// doubledArray => [2, 4, 6]
+```
+
+```javascript
+// DECLARATIVE - tell software just WHAT you want
+var doubledArray = [1, 2, 3].map(function(val) {return val * 2;});
+// doubledArray => [2, 4, 6]
+```
+
+```javascript
+// Declarative and point-free are friends
+function double(val) {
+    return val * 2;
+}
+var doubledArray = [1, 2, 3].map(double);
+// doubledArray => [2, 4, 6]
+```
+
+
+##Point-Free Programming
+> **Bottom Line**: *Write code that is more adaptable, readable, and succinct*
+
+**Definition**: In *point-free programming*, functions are expressed as combinations of simpler functions without ever mentioning their arguments.
+
+
+**Example**: Consider the function, `print(x)`:
+```javascript
+function print(x) {
+    console.log(x);
+}
+```
+Next, we use `print` to act on an array:
+```javascript
+// NOT point-free
+[1, 2, 3].forEach(function printX(x) {
+    print(x);
+});
+
+// point-free
+[1, 2, 3].forEach(print);
+```
+
+##Purity
+> Under construction
+
 ##Fluency
 > **Bottom Line**: *Improve your code's readability with [function chaining](https://en.wikipedia.org/wiki/Fluent_interface)*
 
@@ -49,60 +113,5 @@ More examples of chaining in the wild:
 - [Bluebird Promises Library](http://bluebirdjs.com/docs/api-reference.html)
 - [JSVerbalExpressions](https://github.com/VerbalExpressions/JSVerbalExpressions)
 
-##Purity
-> Under construction
-
-##Point-Free Programming
-> **Bottom Line**: *Write code that is more adaptable, readable, and succinct*
-
-**Definition**: In *point-free programming*, functions are expressed as combinations of simpler functions without ever mentioning their arguments.
-
-
-**Example**: Consider the function, `print(x)`:
-```javascript
-function print(x) {
-    console.log(x);
-}
-```
-Next, we use `print` to act on an array:
-```javascript
-// NOT point-free
-[1, 2, 3].forEach(function printX(x) {
-    print(x);
-});
-
-// point-free
-[1, 2, 3].forEach(print);
-```
-
-##Declarative Programming
-> **Bottom Line**: *Avoid un-needed index variables and write cleaner code*
-
-```javascript
-// IMPERATIVE - tell software WHAT you want and HOW you want it
-var arr = [1, 2, 3];
-var doubledArray = [];
-var i;
-for (i = 0; i < arr.length; i++) {
-    doubledArray[i] = arr[i] * 2;
-}
-// doubledArray => [2, 4, 6]
-```
-
-```javascript
-// DECLARATIVE - tell software just WHAT you want
-var doubledArray = [1, 2, 3].map(function(val) {return val * 2;});
-// doubledArray => [2, 4, 6]
-```
-
-```javascript
-// Declarative and point-free are friends
-function double(val) {
-    return val * 2;
-}
-var doubledArray = [1, 2, 3].map(double);
-// doubledArray => [2, 4, 6]
-```
-
-##Currying and Partial Application
+## Composition
 > Under construction
