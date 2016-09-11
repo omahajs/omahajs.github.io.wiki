@@ -1,4 +1,5 @@
-- [nightmare.js](#casperjs---)
+- [grasp](#grasp---)
+- [nightmare.js](#nightmare---)
 - [nodemon](#nodemon---)
 - [npm-check-updates](#npm-check-updates---)
 - [npmrc](#npmrc---)
@@ -7,6 +8,12 @@
 - [snyk](#snyk---) ("So Now You Know")
 
 ---
+
+[grasp](https://github.com/gkz/grasp/) [![bitHound Score](https://www.bithound.io/github/gkz/grasp/badges/score.svg)](https://www.bithound.io/github/gkz/grasp) [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/gkz/grasp.svg)](http://isitmaintained.com/project/gkz/grasp "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/gkz/grasp.svg)](http://isitmaintained.com/project/gkz/grasp "Percentage of issues still open")
+--------
+[![npm badge](https://nodei.co/npm/grasp.png?downloads=true&downloadRank=true&stars=true)](https://www.npmjs.com/package/grasp)
+![Download Histogram](https://nodei.co/npm-dl/grasp.png?&height=3&months=6)
+> Search, replace, and refactor your JavaScript code based on its structure rather than its text
 
 [nightmare](https://github.com/segmentio/nightmare) [![bitHound Score](https://www.bithound.io/github/segmentio/nightmare/badges/score.svg)](https://www.bithound.io/github/segmentio/nightmare) [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/segmentio/nightmare.svg)](http://isitmaintained.com/project/segmentio/nightmare "Average time to resolve an issue") [![Percentage of issues still open](http://isitmaintained.com/badge/open/segmentio/nightmare.svg)](http://isitmaintained.com/project/segmentio/nightmare "Percentage of issues still open")
 --------
