@@ -86,7 +86,7 @@ counter = 41;
 console.log(increment(2));//3
 ```
 
-- In practice, writing pure functions often results in writing functions with more parameters.  This "side effect" (pun *intended*) of writing more "mathematical" code, is mitigated by also utilizing concepts like [composition](#composability) to write smaller functions that serve as "building blocks" for larger and more complicated functions.
+- In practice, writing pure functions often results in writing functions with more parameters.  This "side effect" (pun *intended*) of writing more "mathematical" code, is mitigated by also utilizing concepts like [composability](#composition) to write smaller functions that serve as "building blocks" for larger and more complicated functions.
 - A good article on functional purity was written by [André Staltz](http://staltz.com/is-your-javascript-function-actually-pure.html)
 
 ##Fluency
