@@ -60,7 +60,7 @@ Next, we use `print` to act on an array:
 ```
 
 ##Purity
-> Under construction
+> **Bottom Line**: *Avoid unwanted [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) and write more maintainable code*
 
 ##Fluency
 > **Bottom Line**: *Improve your code's readability with [function chaining](https://en.wikipedia.org/wiki/Fluent_interface)*
