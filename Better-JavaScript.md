@@ -62,6 +62,33 @@ Next, we use `print` to act on an array:
 ##Purity
 > **Bottom Line**: *Avoid unwanted [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) and write code that performs more consistently*
 
+```javascript
+// NOT Pure
+var counter = 0;
+var increment = function() {
+    return ++counter;
+};
+
+console.log(increment());//1
+console.log(increment());//2
+counter = 41;
+console.log(increment());//42
+
+// Pure
+var counter = 0;
+var increment = function(counter) {
+    return counter + 1;
+};
+
+console.log(increment(0));//1
+console.log(increment(1));//2
+counter = 41;
+console.log(increment(2));//3
+```
+
+- In practice, writing pure functions often results in writing functions with more parameters.  This "side effect" (pun *intended*) of writing more "mathematical" code, is mitigated by also utilizing concepts like [composability](#composability) to write smaller functions to serve as "building blocks" for larger and more complicated functions. Ideally, one should find himself/herself writing *less* code.
+- A good article on functional purity was written by [André Staltz](http://staltz.com/is-your-javascript-function-actually-pure.html)
+
 ##Fluency
 > **Bottom Line**: *Improve your code's readability with [function chaining](https://en.wikipedia.org/wiki/Fluent_interface)*
 
