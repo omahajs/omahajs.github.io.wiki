@@ -141,9 +141,10 @@ More examples of chaining in the wild:
 - [JSVerbalExpressions](https://github.com/VerbalExpressions/JSVerbalExpressions)
 
 ## Composition
-> **Bottom Line:** *Simplify your syntax and maximize modularity by building composite functions with functions*
+> **Bottom Line:** *Simplify your syntax and maximize modularity*
 
 ```javascript
+// Building composite functions with functions
 // Not a new concept
 // Not unique to functional programming
 function isNumberLike(val) {
