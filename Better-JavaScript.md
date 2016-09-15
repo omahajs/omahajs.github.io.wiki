@@ -63,27 +63,26 @@ Next, we use `print` to act on an array:
 > **Bottom Line**: *Avoid unwanted [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) and write code that performs more consistently*
 
 ```javascript
-// NOT Pure
-var counter = 0;
-var increment = function() {
-    return ++counter;
+var obj = {
+    foo: function() {console.log('bar');}
 };
 
-console.log(increment());//1
-console.log(increment());//2
-counter = 41;
-console.log(increment());//42
+// NOT PURE
+function triggerFoo() {
+    obj.foo();
+}
 
-// Pure
-var counter = 0;
-var increment = function(counter) {
-    return counter + 1;
-};
+// PURE
+function triggerFoo(obj) {
+    obj.foo();
+}
 
-console.log(increment(0));//1
-console.log(increment(1));//2
-counter = 41;
-console.log(increment(2));//3
+// BONUS POINTS
+function triggerFoo(obj) {
+    if (typeof(obj.foo) === 'function') {
+        obj.foo();
+    }
+}
 ```
 
 - In practice, writing pure functions often results in writing functions with more parameters.  This "side effect" (pun *intended*) of writing more "mathematical" code, is mitigated by also utilizing concepts like [composability](#composition) to write smaller functions that serve as "building blocks" for larger and more complicated functions.
