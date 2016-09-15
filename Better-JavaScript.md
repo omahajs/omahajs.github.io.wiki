@@ -68,6 +68,7 @@ var obj = {
 };
 
 // NOT PURE
+// This function depends-on/mutates external variables/state
 function triggerFoo() {
     obj.foo();
 }
