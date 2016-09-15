@@ -141,4 +141,22 @@ More examples of chaining in the wild:
 - [JSVerbalExpressions](https://github.com/VerbalExpressions/JSVerbalExpressions)
 
 ## Composition
-> Under construction
+> **Bottom Line:** *Simplify your syntax and maximize modularity by building composite functions with functions*
+
+```javascript
+// Not a new concept
+// Not unique to functional programming
+function isNumberLike(val) {
+    return  isNaN(Number(val));
+}
+console.log(isNumberLike(3));//true
+console.log(isNumberLike('42'));//true
+console.log(isNumberLike('foo'));//false
+
+// Composing with an FP lib simplify your syntax
+var _ = require('lodash');
+var isNumberLike = _.flowRight(isNaN, Number);
+console.log(isNumberLike(3));//true
+console.log(isNumberLike('42'));//true
+console.log(isNumberLike('foo'));//false
+```
