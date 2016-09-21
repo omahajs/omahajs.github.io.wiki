@@ -7,6 +7,9 @@
 - [Ramda.js Bookmarklet](https://github.com/ramda/ramda/blob/master/BOOKMARKLET.md)
 > *Use Ramda.js in the developer console*
 
+- [Mancy](https://github.com/princejwesley/Mancy)
+> *Electron based NodeJS REPL*
+
 - [Node Runtime](https://nodejs.org/en/docs/)
   - Install [Node.js](https://nodejs.org/en/download/) (more confident coders might consider [nvm](https://github.com/creationix/nvm))
   - open a command prompt (powershell, bash terminal, whatever...)
