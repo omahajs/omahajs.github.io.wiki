@@ -130,6 +130,7 @@ Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed
   - [OpenSCAP](http://www.open-scap.org/) - Improve security of your infrastructure using open source tools
   - [malc0de](http://malc0de.com/dashboard/) - Updated database of domains hosting malicious excutables
   - [SECURELIST](https://securelist.com/) - Information about Viruses, Hackers, and Spam
+  - [SECURELIST Targeted Cyber Attacks Logbook](https://apt.securelist.com)
   - [threat post](https://threatpost.com/) - The first stop for security news
   
 Fun
