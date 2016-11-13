@@ -132,6 +132,7 @@ Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed
   - [SECURELIST](https://securelist.com/) - Information about Viruses, Hackers, and Spam
   - [SECURELIST Targeted Cyber Attacks Logbook](https://apt.securelist.com)
   - [threat post](https://threatpost.com/) - The first stop for security news
+  - [Kaspersky Cyberthreat Real-time Map](https://cybermap.kaspersky.com/widget/)
   
 Fun
 ---
