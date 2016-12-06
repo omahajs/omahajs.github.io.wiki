@@ -137,6 +137,7 @@ Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed
   
 Fun
 ---
+- [windows93.net](http://www.windows93.net/) - Words can hardly convey...
 - [Lightsaber Escape](https://lightsaber.withgoogle.com/) - *Phone and desktop required*
 - [HelloRun](http://hellorun.helloenjoy.com/)
 - [cubes.io](http://cubes.io/) - _3D cellular automata_
