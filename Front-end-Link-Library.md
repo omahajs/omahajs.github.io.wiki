@@ -44,8 +44,8 @@ Getting Started
   - [first aid git](http://firstaidgit.io/#/) - _A searchable collection of the most frequently asked Git questions_
   - [Interactive Git Cheatsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
 
-Web Tools
----------
+Web Tools & Training
+--------------------
 - Bookmarklets:
   - [Ramda in the Console](https://github.com/ramda/ramda/blob/master/BOOKMARKLET.md)
   - [Squirt speed reader](https://www.squirt.io/install.html)
@@ -80,6 +80,7 @@ Web Tools
   - [StyleStats](http://www.stylestats.org/) - _An evaluating tool for writing better CSS_
   - [Stylify Me](http://stylifyme.com/) - Gain an overview of a site's style guide
 - **Security**
+  - [XSS Game](https://xss-game.appspot.com) - Learn about XSS vulnerabilities by exploiting them!
   - [CSP Playground](http://www.cspplayground.com/home) - _Content Security Policy_ Playground
   - [SecurityHeaders.io](https://securityheaders.io/) - Assess website security based HTTP response headers
   - [SSL Decoder](https://ssldecoder.org/)
