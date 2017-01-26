@@ -83,6 +83,7 @@ Web Tools & Training
   - [XSS Game](https://xss-game.appspot.com) - Learn about XSS vulnerabilities by exploiting them!
   - [CSP Playground](http://www.cspplayground.com/home) - _Content Security Policy_ Playground
   - [SecurityHeaders.io](https://securityheaders.io/) - Assess website security based HTTP response headers
+  - [Everything you need to know about HTTP security headers](https://blog.appcanary.com/2017/http-security-headers.html)
   - [SSL Decoder](https://ssldecoder.org/)
   - [virustotal](https://www.virustotal.com/) - Free service that analyzes suspicious files and URLs
 
