@@ -92,7 +92,6 @@ Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed
 - [Quartz Bad Data Guide](https://github.com/Quartz/bad-data-guide/blob/master/README.md)
 - [Google Chrome DevTools Cheatsheet](http://anti-code.com/devtools-cheatsheet/)
 - [Help Me Build...](https://helpmebuild.io/) - _HelpMeBuild.io helps you discover high quality tools_
-- [stats.js.org](http://stats.js.org/) - _Gathering statistics on JavaScript projects since 2015_
 - [news.js.org](http://news.js.org/) - _Spreading the News about JavaScript since 2015_
 - [Echo JS](http://www.echojs.com/)
 - [JavaScripting](http://www.javascripting.com/) - _The definitive source of the best JavaScript libraries, frameworks, and plugins._
