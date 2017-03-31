@@ -138,6 +138,7 @@ Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed
   
 Fun
 ---
+- [cube composer](http://david-peter.de/cube-composer/) - Game that teaches you functional coding concepts
 - [windows93.net](http://www.windows93.net/) - Words can hardly convey...
 - [Lightsaber Escape](https://lightsaber.withgoogle.com/) - *Phone and desktop required*
 - [HelloRun](http://hellorun.helloenjoy.com/)
