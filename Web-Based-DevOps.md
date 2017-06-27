@@ -11,6 +11,5 @@
 - [FTPLOY.](http://ftploy.com/) - _Goodbye drag & drop. Hello push & deploy._
 - [Semaphore CI](https://semaphoreci.com/)
 - [shippable](https://app.shippable.com/) -  _ship without friction_
-- [snap](https://snap-ci.com/?view=tile) - _Deliver **reliable** software, **faster**_
 - [Travis CI](https://travis-ci.org/) - _Test and Deploy with Confidence_
 - [wercker](http://wercker.com/) - _Automation-driven development_
