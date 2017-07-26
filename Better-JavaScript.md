@@ -152,12 +152,4 @@ let isNumberLike = val => !isNaN(Number(val));
 console.log(isNumberLike(3));//true
 console.log(isNumberLike('42'));//true
 console.log(isNumberLike('foo'));//false
-
-// Composing with an FP lib simplify your syntax
-const {flow, negate} = require('lodash');
-let isNumberLike = _.flow(Number, negate(isNaN));
-
-console.log(isNumberLike(3));//true
-console.log(isNumberLike('42'));//true
-console.log(isNumberLike('foo'));//false
 ```
