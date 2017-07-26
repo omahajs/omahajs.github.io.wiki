@@ -147,9 +147,8 @@ More examples of chaining in the wild:
 // Building composite functions with functions
 // Not a new concept
 // Not unique to functional programming
-function isNumberLike(val) {
-    return  isNaN(Number(val));
-}
+let isNumberLike = val => !isNaN(Number(val));
+
 console.log(isNumberLike(3));//true
 console.log(isNumberLike('42'));//true
 console.log(isNumberLike('foo'));//false
