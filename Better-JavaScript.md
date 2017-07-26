@@ -6,7 +6,7 @@ Table of Contents
 - [Fluency](https://github.com/omahajs/omahajs.github.io/wiki/Better-JavaScript#fluency)
 - [Composition](https://github.com/omahajs/omahajs.github.io/wiki/Better-JavaScript#composition)
 
-##Declarative Programming
+## Declarative Programming
 > **Bottom Line**: *Avoid un-needed index variables and write cleaner code*
 
 ```javascript
@@ -36,7 +36,7 @@ var doubledArray = [1, 2, 3].map(double);
 ```
 
 
-##Point-Free Programming
+## Point-Free Programming
 > **Bottom Line**: *Write code that is more adaptable, readable, and succinct*
 
 **Definition**: In *point-free programming*, functions are expressed as combinations of simpler functions without ever mentioning their arguments.
@@ -59,7 +59,7 @@ Next, we use `print` to act on an array:
 [1, 2, 3].forEach(print);
 ```
 
-##Purity
+## Purity
 > **Bottom Line**: *Avoid unwanted [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) and write code that performs more consistently*
 
 ```javascript
@@ -89,7 +89,7 @@ function triggerFoo(obj) {
 - In practice, writing pure functions often results in writing functions with more parameters.  This "side effect" (pun *intended*) of writing more "mathematical" code, is mitigated by also utilizing concepts like [composability](#composition) to write smaller functions that serve as "building blocks" for larger and more complicated functions.
 - A good article on functional purity was written by [André Staltz](http://staltz.com/is-your-javascript-function-actually-pure.html)
 
-##Fluency
+## Fluency
 > **Bottom Line**: *Improve your code's readability with [function chaining](https://en.wikipedia.org/wiki/Fluent_interface)*
 
 **Example**: Using [Underscore.js](http://underscorejs.org/):
