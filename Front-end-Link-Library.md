@@ -33,6 +33,7 @@ Getting Started
   - [HTML Vocabulary](http://apps.workflower.fi/vocabs/html/en)
   - [CSS Vocabulary](http://apps.workflower.fi/vocabs/css/en)
   - [CSS Guidelines](http://cssguidelin.es/#css-selectors)
+  - [CSS Triggers](https://csstriggers.com/) - A reference for the render impact of mutating CSS properties
   - [Better Dropdown Menus](https://css-tricks.com/dropdown-menus-with-more-forgiving-mouse-movement-paths/)
   - [CSS Pro Tips](https://github.com/AllThingsSmitty/css-protips?utm_campaign=Front+End+Dev+Weekly&utm_medium=email&utm_source=Front_End_Dev_Weekly_81)
   - [CSS-only Dropdowns with the Checkbox Hack](http://tutorialzine.com/2015/08/quick-tip-css-only-dropdowns-with-the-checkbox-hack/)
