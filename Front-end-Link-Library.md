@@ -139,6 +139,9 @@ Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed
   
 Fun
 ---
+- [Frinkiac](https://frinkiac.com/) - Create meme images and animated GIFs from searchable screenshots of any Simpsons episode!
+- [Morbotron](https://morbotron.com/) - Like [Frinkiac](https://frinkiac.com/), but for **Futurama**
+- [Master of all Science](https://masterofallscience.com/) - Like [Morbotron](https://morbotron.com/), but for **Rick & Morty**
 - [cube composer](http://david-peter.de/cube-composer/) - Game that teaches you functional coding concepts
 - [windows93.net](http://www.windows93.net/) - Words can hardly convey...
 - [Lightsaber Escape](https://lightsaber.withgoogle.com/) - *Phone and desktop required*
