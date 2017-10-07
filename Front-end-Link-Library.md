@@ -72,6 +72,7 @@ Web Tools & Training
   - [JS Code Generator Demo](https://estools.github.io/escodegen/demo/index.html)
   - [jQuery Source Viewer](http://james.padolsey.com/jquery/)
 - **CSS**
+  - [CSS Specificity Calculator](https://specificity.keegan.st/) - A visual way to understand CSS specificity.
   - [CSS Deck](http://cssdeck.com/) - _#CSSis {beautiful}_
   - [TRIDIV](http://tridiv.com/) - _Making 3D in CSS has never been easier._
   - [CSS Menu Maker](http://cssmenumaker.com/) - _Make awesome menus_ (for **FREE**)
