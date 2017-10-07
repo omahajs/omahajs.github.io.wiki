@@ -40,7 +40,7 @@ Getting Started
   - [Everything you always wanted to know about touch icons](https://mathiasbynens.be/notes/touch-icons) - “Touch icons” are the favicons of mobile devices and tablets.
   - [Favicon Cheatsheet](https://github.com/audreyr/favicon-cheat-sheet)
   - [Eric Meyer CSS Reset](http://meyerweb.com/eric/tools/css/reset/)
-  - [Sub-Pixel Problems in CSS [JSFiddle Demo](https://jsfiddle.net/q5BQs/3/)](http://ejohn.org/blog/sub-pixel-problems-in-css/)
+  - [Sub-Pixel Problems in CSS (JSFiddle Demo)](https://jsfiddle.net/q5BQs/3/)](http://ejohn.org/blog/sub-pixel-problems-in-css/)
 - **Git**
   - [first aid git](http://firstaidgit.io/#/) - _A searchable collection of the most frequently asked Git questions_
   - [Interactive Git Cheatsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
