@@ -1,3 +1,6 @@
+- [sequential](https://sequential.js.org/)
+> Read. Write. Show JavaScript. Live execution. Use any "browserify-able" library with `load(...)` and a CDN (like [rawgit](https://rawgit.com/), [cdnjs](https://cdnjs.com), [jsdelivr](https://www.jsdelivr.com/), [unpkg](https://unpkg.com/ or [wzrd.in](https://wzrd.in/))
+
 - [RunKit (formerly known as tonic)](https://runkit.com/home)
 > *Interactive playground connected to a complete node environment right in your browser (complete access to all modules in [npm](https://www.npmjs.com/))*
 
