@@ -30,6 +30,7 @@ Getting Started
   - [What Web Can Do Today](https://whatwebcando.today/) - An overview of the device integration HTML5 APIs
   - [WAI-ARIA 1.0 Authoring Practices](http://www.w3.org/TR/wai-aria-practices/#aria_ex)
   - [Web Accessibility Basics](http://accessibility.parseapp.com/) - Hands on tutorial from facebook
+  - [The Accessibility Cheatsheet](https://bitsofco.de/the-accessibility-cheatsheet/?utm_source=frontendfocus&utm_medium=email)
   - [HTML Vocabulary](http://apps.workflower.fi/vocabs/html/en)
   - [CSS Vocabulary](http://apps.workflower.fi/vocabs/css/en)
   - [CSS Guidelines](http://cssguidelin.es/#css-selectors)
