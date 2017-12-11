@@ -127,6 +127,7 @@ Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed
   - [Node Security Project](https://nodesecurity.io/)
   - [So Now You Know (Snyk) Vulnerability Database (VulnDB)](https://snyk.io/vuln/) - Detailed information and remediation guidance for known vulnerabilities
   - [OWASP Mantra Hackery](http://www.getmantra.com/hackery/)
+  - [SecLists](https://github.com/danielmiessler/SecLists) - The pentester's companion
   - [Understanding CSRF](https://github.com/pillarjs/understanding-csrf) - What are CSRF tokens and how do they work?
   - [HTML5 Security Cheatsheet](http://heideri.ch/jso/) - _What your browser does when you look away..._
   - [Sandcat Browser](http://www.syhunt.com/sandcat/) - _Browser that brings unique features that are useful for pen-testers and web developers_
