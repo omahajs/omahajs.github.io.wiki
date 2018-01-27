@@ -142,6 +142,7 @@ Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed
   
 Fun
 ---
+- [JS NES](https://jsnes.fir.sh/) - JavaScript NES emulator
 - [Frinkiac](https://frinkiac.com/) - Create meme images and animated GIFs from searchable screenshots of any Simpsons episode!
 - [Morbotron](https://morbotron.com/) - Like [Frinkiac](https://frinkiac.com/), but for **Futurama**
 - [Master of all Science](https://masterofallscience.com/) - Like [Morbotron](https://morbotron.com/), but for **Rick & Morty**
