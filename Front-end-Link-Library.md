@@ -120,6 +120,7 @@ Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed
   - [Google Nexus website menu](http://tympanus.net/Tutorials/GoogleNexusWebsiteMenu/) ([Codrops](http://tympanus.net/codrops/) Demo)
 - **Legal**
   - [tl;dr Legal](https://tldrlegal.com/) - _Software licenses in plain English_
+  - [OSS Ninja](https://oss.ninja/) - Open Source licenses with just a link.
   - [Bonsai](https://www.hellobonsai.com/) - _Bulletproof contracts, simple e-signing, integrated escrow._
   - [TermsFeed](https://termsfeed.com) - _Instant Legal Agreements (Pre-screened by lawyers and Attorneys)_
   - [Docracy](http://www.docracy.com/) - _The web's only open collection of legal contracts and the best way to negotiate and sign documents online._
