@@ -100,6 +100,7 @@ Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed
 - [JavaScripting](http://www.javascripting.com/) - _The definitive source of the best JavaScript libraries, frameworks, and plugins._
 - [Styleguides.io](http://styleguides.io/) - _Website Style Guide Resources_
 - [Find Guidelines on the Web](http://findguidelin.es/) - _The Fastest way to brand assets_
+- [Laws of UX](https://lawsofux.com/) - List of UX "laws"
 - [UX Myths](http://uxmyths.com/) - _Build your website based on evidence, not false beliefs_
 - **Inspiration**
   - [NavNav](http://navnav.co/) - _A ton of CSS, jQuery, and JavaScript responsive navigation examples, demos, and tutorials from all over the web._
